@@ -1,8 +1,8 @@
-72e60832e134d1706538c2f5869cbd5c *DESCRIPTION
+932ec9f914fe3811a8f270dfc85fe42f *DESCRIPTION
 ac034f5c407720f4679bd3e3fe3cb69f *NAMESPACE
-b90a716dc2fce0198a8b18af9f5fef99 *NEWS.md
+58193cdc7f80134205270b223a6f4baa *NEWS.md
 398dd1b48ffeff26b1e1a439d5032dec *R/RcppExports.R
-68d64daa2729f51b59874dfc43f092ff *R/arg_check_functions.R
+fa8d152ed72a5606aff8360467738677 *R/arg_check_functions.R
 07194cbf5660d2e9a59af3a44c39ed4e *R/bn.test.R
 a9b619822e5115abfe6383c937c5b1be *R/bn.zones.R
 4dcd76132ea090d52983dcb99514401d *R/cepp.sim.R
@@ -75,7 +75,7 @@ c8710feb3678f86176af07b15c2ad3d8 *R/optimal_ubpop-plot.R
 f7b00def8ea4596ddcef8b79d602104e *R/optimal_ubpop.R
 1ed83cb6902954024b921140ebcbe89d *R/preamble.R
 8818296930629a869fb3302b32fd2741 *R/precog.sim.R
-7bd5c207deeb5c3be4310ec372fb56d9 *R/precog.test.R
+174fbb9e12f66183b173297af78b0993 *R/precog.test.R
 e83d6348aed7312b30df78e3ae89298f *R/rflex.midp.R
 85817ffe73689fcaae039784f064952e *R/rflex.sim.R
 21a984a3a4751337fba03b82f6cf9af6 *R/rflex.test.R
@@ -108,8 +108,8 @@ a7c937627879d94f4b6c3cf2f0d8ba31 *R/tango.stat.R
 2dd2ad37b4cd9dbe9dd482a8131e40e4 *R/uls.test.R
 54a86a6d2a295ea0c0d20dbcd54e22da *R/uls.zones.R
 0321cf031c5346a345a6bb888a1eaddb *R/zones.sum.R
-b54db8794555342c4feee5fe0b1b8f5b *build/partial.rdb
-a208f652fe331ec4c66f63c29a526fd8 *build/vignette.rds
+5efad051a13b6f8a46fa96eadf730ac9 *build/partial.rdb
+17098fd04a2fa2b9389da0a0e4e05021 *build/vignette.rds
 cdad9a30c06bb1b83efaa773131434ce *data/neast.rda
 7fb98cf0dfe54112a058886d9c286005 *data/neastw.rda
 91a7b00d0fe20f434bb7bc25c3883ec2 *data/nydf.rda
@@ -119,7 +119,7 @@ cdad9a30c06bb1b83efaa773131434ce *data/neast.rda
 a7b4191b9162a6ae777b3d58fc95b6c8 *data/nyw.rda
 bf6d1e659e025704cb3f1bba9f621130 *inst/doc/smerc_demo.R
 74e1b705f88d2ea846284976d0bd7bea *inst/doc/smerc_demo.Rmd
-f1030ac7887b9bdd684a041b75278fce *inst/doc/smerc_demo.html
+4ac505d362404e749d37f6759ad9bf0f *inst/doc/smerc_demo.html
 b94d3555fb61a1086a102dd36f1a5a5d *inst/randomTests/test-optimal_ubpop-randomTests.R
 c6a88b9e527405e719db077d089c736f *inst/randomTests/test-seq_scan_test-randomTests.R
 985ebcd27169701d2c9e5762fb2d09c4 *inst/testdata-raw/create_bn_test_ref_rda.R
@@ -212,7 +212,7 @@ c0c2d1c572a063b89494683bf1c251ab *man/plot.smerc_cluster.Rd
 a9da33818026691fe911df91775bee6a *man/plot.smerc_optimal_ubpop.Rd
 6924c78f95cc7414bef2aff65f534fae *man/plot.tango.Rd
 f2d829984aec36ea23ad5550077444a5 *man/precog.sim.Rd
-ba0b647946668a510c7e54fee564b56b *man/precog.test.Rd
+c416a2eeb8f4c157f404298996984486 *man/precog.test.Rd
 2f89eacf6bc9c32bec1a0d5be889ca44 *man/prep.mst.Rd
 eb88ad5015a135f9bbe54327ed5d8aaf *man/print.smerc_cluster.Rd
 6a77c87803baf03d6dbda9d3c5d96240 *man/print.smerc_optimal_ubpop.Rd
@@ -234,7 +234,7 @@ cca864f890ef78e83be3e868116d8315 *man/scan_stat.Rd
 8b079183656000b8d7126c7967be5e04 *man/seq_scan_test.Rd
 d556b03338d7c8e0ea15c8c06cec343b *man/sig_noc.Rd
 4f9ec78746890b327edaf20e0be6fc4b *man/sig_prune.Rd
-30ce6adc296b46eade487b2e72e14c7e *man/smerc.Rd
+380475ac93bb81f234647aff6e6e1a33 *man/smerc.Rd
 5a905ac85c8c5af8140f7be0e869a560 *man/smerc_cluster.Rd
 7dd75bb6a0d7481f5bdfbd27e24bc0f6 *man/stat.poisson.adj.Rd
 b54e29de1052ba3b22196c2e56e24d0e *man/summary.smerc_cluster.Rd
@@ -308,7 +308,7 @@ a5efb89fd6784b3d300d332032c2d6e7 *tests/testthat/test-flex.test-ref.R
 0a79b95f2da4df1ee3c389421e4caf47 *tests/testthat/test-mlf.test-ref.R
 93a33db32e8108e336fe0a8bf97c3425 *tests/testthat/test-mlink.test-ref.R
 5cda1fcad007ac04e89a3031f1987c7e *tests/testthat/test-optimal_ubpop.R
-f35a8955f0f945442d8ca058c2c474b8 *tests/testthat/test-precog.test.R
+72e4de4fe474a9018a46d410c84786c7 *tests/testthat/test-precog.test.R
 9229c2ae6db84498bbff42224bdc1862 *tests/testthat/test-rflex.test-binomial.R
 947d3fa02b1abd7223d1437363583e6c *tests/testthat/test-rflex.test-poisson.R
 66c53f586d443f9fc946911b9c21e5d2 *tests/testthat/test-rflex.test-ref.R
