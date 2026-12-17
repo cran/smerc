@@ -1,7 +1,7 @@
 Package: smerc
 Type: Package
 Title: Statistical Methods for Regional Counts
-Version: 1.8.6
+Version: 1.8.7
 Authors@R: 
     c(person(given = "Joshua",
             family = "French",
@@ -26,9 +26,9 @@ VignetteBuilder: knitr
 LinkingTo: Rcpp, RcppProgress
 Config/roxygen2/version: 8.0.0
 NeedsCompilation: yes
-Packaged: 2026-08-04 17:42:10 UTC; frencjos
+Packaged: 2026-12-16 19:30:47 UTC; frencjos
 Author: Joshua French [aut, cre] (ORCID:
     <https://orcid.org/0000-0002-9708-3353>),
   Mohammad Meysami [ctb] (ORCID: <https://orcid.org/0000-0002-3322-5244>)
 Repository: CRAN
-Date/Publication: 2026-08-20 05:20:27 UTC
+Date/Publication: 2026-12-17 16:50:02 UTC
